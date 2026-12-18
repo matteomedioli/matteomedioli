@@ -237,44 +237,6 @@ const { A, B } = iso;
 const SANS = "ui-sans-serif, system-ui, -apple-system, sans-serif";
 const MONO = "ui-monospace, SFMono-Regular, Menlo, monospace";
 
-function header() {
-  const parts = [
-    ["graph$ ", "#38BDF8", 700],
-    ["MATCH ", "#C084FC", 400],
-    ["(m:Engineer {handle: ", "#D7E3F8", 400],
-    [`"${USERNAME}"`, "#34D399", 400],
-    ["})-[:COMMITTED]->(c:Contribution)", "#D7E3F8", 400],
-    [" RETURN ", "#C084FC", 400],
-    ["m, c", "#D7E3F8", 400],
-  ];
-  const chars = parts.reduce((a, [t]) => a + t.length, 0);
-  const chipW = Math.round(chars * 7.3 + 30);
-  const chipX = 1232 - chipW;
-  let tx = chipX + 15;
-  const tspans = parts
-    .map(([t, c, w]) => {
-      const s = `<tspan x="${tx}" fill="${c}"${w === 700 ? ' font-weight="700"' : ""}>${escapeXml(t)}</tspan>`;
-      tx += Math.round(t.length * 7.3);
-      return s;
-    })
-    .join("");
-  const chip = `<rect x="${chipX}" y="17" width="${chipW}" height="30" rx="15" fill="#0D1526" stroke="#1D2A44"/>
-  <text y="36.5" font-family="${MONO}" font-size="12">${tspans}</text>`;
-  const sample = MOCK
-    ? `<g><rect x="1120" y="1236" width="112" height="24" rx="12" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.7"/>
-    <text x="1176" y="1252" text-anchor="middle" fill="#FBBF24" font-size="9.5" font-weight="700" font-family="${MONO}">SAMPLE DATA</text></g>`
-    : "";
-  return `
-  <rect x="48" y="14" width="36" height="36" rx="10" fill="url(#markGrad)" stroke="#2E5C8A" stroke-opacity="0.6"/>
-  <line x1="60.5" y1="28" x2="71" y2="39" stroke="#BFE6FF" stroke-width="1.4"/>
-  <circle cx="60.5" cy="28" r="3.2" fill="#FFFFFF"/>
-  <circle cx="71" cy="39" r="2.6" fill="#BFE6FF"/>
-  <text x="96" y="32" fill="#F1F6FF" font-size="19" font-weight="700" font-family="${SANS}">Matteo Medioli</text>
-  <text x="96" y="49" fill="#7E90B8" font-size="11.5" font-family="${SANS}">Machine Learning Engineer · Applied AI, LLMs &amp; Knowledge Graphs</text>
-  ${chip}${sample}
-  <line x1="48" y1="64" x2="1232" y2="64" stroke="#16223A"/>`;
-}
-
 const ICONS = {
   "LangChain": { d: "M13.796 0a6.93 6.93 0 0 0-4.91 2.019L5.451 5.455l3.273 3.27 3.432-3.432a2.284 2.284 0 0 1 3.277 0 2.28 2.28 0 0 1 0 3.275L12 12.001l3.273 3.273 3.433-3.435c2.692-2.692 2.692-7.127 0-9.82A6.92 6.92 0 0 0 13.796 0m-5.07 8.728-3.433 3.434c-2.692 2.693-2.692 7.126 0 9.819A6.92 6.92 0 0 0 10.203 24a6.93 6.93 0 0 0 4.911-2.02l3.432-3.432-3.271-3.272-3.433 3.433a2.284 2.284 0 0 1-3.277 0 2.28 2.28 0 0 1 0-3.276L12 12z", fill: "#7FC8FF" },
   "Pydantic AI": { d: "m23.826 17.316-4.23-5.866-6.847-9.496c-.348-.48-1.151-.48-1.497 0l-6.845 9.494-4.233 5.868a.925.925 0 0 0 .46 1.417l11.078 3.626h.002a.92.92 0 0 0 .572 0h.002l11.077-3.626c.28-.092.5-.31.59-.592a.916.916 0 0 0-.13-.825h.002ZM12.001 4.07l4.44 6.158-4.152-1.36c-.032-.01-.066-.008-.098-.016a.8.8 0 0 0-.096-.016c-.032-.004-.062-.016-.094-.016s-.062.012-.094.016a.74.74 0 0 0-.096.016c-.032.006-.066.006-.096.016L7.59 10.221l-.026.008 4.44-6.158h-.002Zm-6.273 8.7 4.834-1.583.516-.168v9.19L2.41 17.372l3.317-4.6Zm7.197 7.437V11.02l5.35 1.752 3.316 4.598-8.666 2.838Z", fill: "#E92063" },
@@ -961,7 +923,6 @@ ${graphGrads}
   <ellipse cx="300" cy="140" rx="340" ry="180" fill="url(#aurora1)"/>
   <ellipse cx="1080" cy="120" rx="300" ry="150" fill="url(#aurora2)"/>
 
-  ${header()}
   ${graphBody}
 
   <ellipse cx="640" cy="1060" rx="580" ry="160" fill="url(#spot)"/>
