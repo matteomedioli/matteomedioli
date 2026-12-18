@@ -85,16 +85,6 @@
   <ellipse cx="1080" cy="120" rx="300" ry="150" fill="url(#aurora2)"/>
 
   
-  <rect x="48" y="14" width="36" height="36" rx="10" fill="url(#markGrad)" stroke="#2E5C8A" stroke-opacity="0.6"/>
-  <line x1="60.5" y1="28" x2="71" y2="39" stroke="#BFE6FF" stroke-width="1.4"/>
-  <circle cx="60.5" cy="28" r="3.2" fill="#FFFFFF"/>
-  <circle cx="71" cy="39" r="2.6" fill="#BFE6FF"/>
-  <text x="96" y="32" fill="#F1F6FF" font-size="19" font-weight="700" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">Matteo Medioli</text>
-  <text x="96" y="49" fill="#7E90B8" font-size="11.5" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">Machine Learning Engineer · Applied AI, LLMs &amp; Knowledge Graphs</text>
-  <rect x="516" y="17" width="716" height="30" rx="15" fill="#0D1526" stroke="#1D2A44"/>
-  <text y="36.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12"><tspan x="531" fill="#38BDF8" font-weight="700">graph$ </tspan><tspan x="582" fill="#C084FC">MATCH </tspan><tspan x="626" fill="#D7E3F8">(m:Engineer {handle: </tspan><tspan x="779" fill="#34D399">&quot;matteomedioli&quot;</tspan><tspan x="889" fill="#D7E3F8">})-[:COMMITTED]-&gt;(c:Contribution)</tspan><tspan x="1130" fill="#C084FC"> RETURN </tspan><tspan x="1188" fill="#D7E3F8">m, c</tspan></text>
-  <line x1="48" y1="64" x2="1232" y2="64" stroke="#16223A"/>
-  
   <g class="edge" data-s="h" data-t="m0"><title>LOGGED</title>
     <path d="M 588.2 385.1 L 453.4 372.2" fill="none" stroke="#2E405F" stroke-width="4" stroke-opacity="0.35" stroke-linecap="round"/>
     <path d="M 588.2 385.1 L 453.4 372.2" fill="none" stroke="#3D5175" stroke-width="1.8" marker-end="url(#arr)"/>
