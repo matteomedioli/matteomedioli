@@ -46,8 +46,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/contrib-graph
+          mv contrib-graph.svg index.html /tmp/contrib-graph/
           git fetch origin output
           git checkout -B output origin/output
+          mv /tmp/contrib-graph/contrib-graph.svg /tmp/contrib-graph/index.html .
           git rm -r --ignore-unmatch .github README.md neo4j-contrib.svg || true
           git add contrib-graph.svg index.html
           git commit -m "update contribution graph" || echo "No changes"
