@@ -33,12 +33,22 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node generate.mjs
 
-      - name: Commit SVG to output branch
+      - name: Build interactive page
+        run: |
+          node -e '
+            const fs = require("fs");
+            const svg = fs.readFileSync("contrib-graph.svg", "utf8");
+            const tpl = fs.readFileSync("scripts/preview.template.html", "utf8");
+            fs.writeFileSync("index.html", tpl.replace("<!-- CONTRIB_GRAPH_SVG -->", () => svg));
+          '
+
+      - name: Commit graph and page to output branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin output
           git checkout -B output origin/output
-          git add contrib-graph.svg
-          git commit -m "update contrib-graph.svg" || echo "No changes"
+          git rm -r --ignore-unmatch .github README.md neo4j-contrib.svg || true
+          git add contrib-graph.svg index.html
+          git commit -m "update contribution graph" || echo "No changes"
           git push origin output

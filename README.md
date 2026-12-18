@@ -24,7 +24,7 @@
 ### `MATCH (m:Engineer)-[:CONTRIBUTES_TO]->(g:GitHub) RETURN m, g`
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/matteomedioli/matteomedioli/output/contrib-graph.svg" title="Open the interactive version">
+  <a href="https://matteomedioli.github.io/matteomedioli/" title="Open the interactive version">
     <img src="https://raw.githubusercontent.com/matteomedioli/matteomedioli/output/contrib-graph.svg" width="100%" alt="Matteo's Contribution Skyline" />
   </a>
 </p>
