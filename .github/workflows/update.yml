@@ -1,0 +1,45 @@
+name: Update Neo4j Graph from README
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+
+permissions:
+  contents: write
+
+jobs:
+  run-readme-script:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Extract generator from README
+        run: |
+          awk '/NEO4J_SCRIPT_START/{flag=1;next}/NEO4J_SCRIPT_END/{flag=0}flag' README.md > generate.mjs
+          test -s generate.mjs
+
+      - name: Run generator
+        env:
+          GITHUB_USERNAME: matteomedioli
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node generate.mjs
+
+      - name: Commit SVG to output branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin output || git branch output
+          git checkout output
+          mv -f neo4j-contrib.svg .
+          git add neo4j-contrib.svg
+          git commit -m "update neo4j-contrib.svg" || echo "No changes"
+          git push origin output
