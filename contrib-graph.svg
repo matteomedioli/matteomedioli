@@ -163,32 +163,32 @@
     <polygon points="635,328 645,328 640,342" fill="#0D1526" stroke="#2E405F" stroke-width="1"/>
     <rect x="566" y="284" width="148" height="38" rx="8" fill="#0D1526" stroke="#2E405F"/>
     <text x="640" y="300" text-anchor="middle" fill="#38BDF8" font-size="10.5" font-weight="700" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">Matteo Medioli</text>
-    <text x="640" y="314" text-anchor="middle" fill="#8CA0BE" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">26 followers · 8 repos</text>
+    <text x="640" y="314" text-anchor="middle" fill="#8CA0BE" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">26 followers · 7 repos</text>
   </g>
   </g>
   <g class="gnode" data-i="m0">
   <g class="bob" style="animation-delay:0s"><g class="morph">
     <circle class="body" cx="403.6" cy="367.4" r="40" fill="url(#sphContribution)" stroke="#428cc8" stroke-width="2"/>
-    <text x="403.6" y="364.4" text-anchor="middle" fill="#232838" font-size="15" font-weight="700" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">1,125</text>
+    <text x="403.6" y="364.4" text-anchor="middle" fill="#232838" font-size="15" font-weight="700" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">1,121</text>
     <text x="403.6" y="380.4" text-anchor="middle" fill="#232838" fill-opacity="0.75" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Contribution</text>
   </g></g>
   <g class="tip">
     <polygon points="398.6,315.4 408.6,315.4 403.6,329.4" fill="#0D1526" stroke="#2E405F" stroke-width="1"/>
     <rect x="329.6" y="271.4" width="148" height="38" rx="8" fill="#0D1526" stroke="#2E405F"/>
-    <text x="403.6" y="287.4" text-anchor="middle" fill="#53affa" font-size="10.5" font-weight="700" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">1,125 contributions</text>
+    <text x="403.6" y="287.4" text-anchor="middle" fill="#53affa" font-size="10.5" font-weight="700" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">1,121 contributions</text>
     <text x="403.6" y="301.4" text-anchor="middle" fill="#8CA0BE" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">last 52 weeks</text>
   </g>
 </g>
 <g class="gnode" data-i="m1">
   <g class="bob" style="animation-delay:0.55s"><g class="morph">
     <circle class="body" cx="432.2" cy="455" r="40" fill="url(#sphCommit)" stroke="#9a7b72" stroke-width="2"/>
-    <text x="432.2" y="452" text-anchor="middle" fill="#232838" font-size="15" font-weight="700" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">41</text>
+    <text x="432.2" y="452" text-anchor="middle" fill="#232838" font-size="15" font-weight="700" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">23</text>
     <text x="432.2" y="468" text-anchor="middle" fill="#232838" fill-opacity="0.75" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Commit</text>
   </g></g>
   <g class="tip">
     <polygon points="427.2,403 437.2,403 432.2,417" fill="#0D1526" stroke="#2E405F" stroke-width="1"/>
     <rect x="358.2" y="359" width="148" height="38" rx="8" fill="#0D1526" stroke="#2E405F"/>
-    <text x="432.2" y="375" text-anchor="middle" fill="#c19a8f" font-size="10.5" font-weight="700" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">41 commits</text>
+    <text x="432.2" y="375" text-anchor="middle" fill="#c19a8f" font-size="10.5" font-weight="700" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">23 commits</text>
     <text x="432.2" y="389" text-anchor="middle" fill="#8CA0BE" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">public repos</text>
   </g>
 </g>
@@ -3029,8 +3029,10 @@
 <text x="1128.4" y="1079.8" text-anchor="middle" fill="#8CA0BE" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Sat, Dec 19, 2026</text>
 </g></g><g class="tile"><title>Sun, Dec 20, 2026 · no contributions</title><g class="fade" style="animation-delay:1.020s"><g class="faces">
 <polygon class="topf" points="1191.1999999999998,1044.8 1201.6,1039.6 1212,1044.8 1201.6,1050" fill="#141D31" stroke="#222F4B" stroke-width="0.5"/>
+</g></g></g><g class="tile"><title>Mon, Dec 21, 2026 · no contributions</title><g class="fade" style="animation-delay:1.055s"><g class="faces">
+<polygon class="topf" points="1182.5,1059.6 1192.9,1054.3999999999999 1203.3000000000002,1059.6 1192.9,1064.8" fill="#141D31" stroke="#222F4B" stroke-width="0.5"/>
 </g></g></g>
-  <circle class="ping" pointer-events="none" cx="1201.6" cy="1044.8" r="6" fill="none" stroke="#7DD3FC" stroke-width="1.5"/>
+  <circle class="ping" pointer-events="none" cx="1192.9" cy="1059.6" r="6" fill="none" stroke="#7DD3FC" stroke-width="1.5"/>
   <ellipse class="sweep" pointer-events="none" cx="640" cy="1035" rx="430" ry="160" fill="url(#sweepGrad)"/>
   <script><![CDATA[
 (function () {
