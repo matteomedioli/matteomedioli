@@ -3058,8 +3058,10 @@
 <text x="1175.5" y="1048.2" text-anchor="middle" fill="#8CA0BE" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Wed, Dec 23, 2026</text>
 </g></g><g class="tile"><title>Thu, Dec 24, 2026 · no contributions</title><g class="fade" style="animation-delay:1.160s"><g class="faces">
 <polygon class="topf" points="1156.3999999999999,1104 1166.8,1098.8 1177.2,1104 1166.8,1109.2" fill="#141D31" stroke="#222F4B" stroke-width="0.5"/>
+</g></g></g><g class="tile"><title>Fri, Dec 25, 2026 · no contributions</title><g class="fade" style="animation-delay:1.195s"><g class="faces">
+<polygon class="topf" points="1147.6999999999998,1118.8 1158.1,1113.6 1168.5,1118.8 1158.1,1124" fill="#141D31" stroke="#222F4B" stroke-width="0.5"/>
 </g></g></g>
-  <circle class="ping" pointer-events="none" cx="1166.8" cy="1104" r="6" fill="none" stroke="#7DD3FC" stroke-width="1.5"/>
+  <circle class="ping" pointer-events="none" cx="1158.1" cy="1118.8" r="6" fill="none" stroke="#7DD3FC" stroke-width="1.5"/>
   <ellipse class="sweep" pointer-events="none" cx="640" cy="1035" rx="430" ry="160" fill="url(#sweepGrad)"/>
   <script><![CDATA[
 (function () {
